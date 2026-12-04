@@ -7,3 +7,4 @@ Mis apuntes y ejercicios de *Grokking Algorithms* (1.ª edición), capítulo por
 | # | Tema | Carpeta |
 |---|---|---|
 | 1 | Búsqueda binaria | [cap01-busqueda-binaria](cap01-busqueda-binaria/) |
+| 1 | Notación Big O | [cap01-big-o](cap01-big-o/) |
